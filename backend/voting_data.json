@@ -1,0 +1,13 @@
+{
+    "title": "college president",
+    "candidates": [
+        "gagan",
+        "sting",
+        "loverboy"
+    ],
+    "votes": {
+        "gagan": 1,
+        "sting": 0,
+        "loverboy": 0
+    }
+}

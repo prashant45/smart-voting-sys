@@ -1,0 +1,5 @@
+Name: pavan
+DOB: 2005-06-15
+Age: 20
+Email: 
+Phone: 
