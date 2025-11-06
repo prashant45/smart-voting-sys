@@ -150,8 +150,8 @@ http://127.0.0.1:5000/voting?role=admin
 
 ## 🧑‍💻 Author
 
-**Kallappa Taryal**
-📧 [[YourEmail@example.com](mailto:YourEmail@example.com)]
+**PRASHANT HIREGOUDRA**
+📧 [[prashant01589209w@gmail.com](mailto:YourEmail@example.com)]
 🌐 [GitHub Profile Link]
 
 ---
